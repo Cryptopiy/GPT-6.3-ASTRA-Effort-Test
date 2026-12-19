@@ -44,6 +44,12 @@ To try the **Linefall** crash test press **F2**, select **Полигон уда�
 
 **If it won't start.** Check that you have 64-bit Windows and opened the extracted folder. If a DLL is missing, extract the complete ZIP again. Avoid third-party DLL sites. The first launch may take time to prepare graphics.
 
+## Скачали весь репозиторий? · Downloaded the repository?
+
+**RU** Если вы выбрали **Code → Download ZIP**, распакуйте папку, откройте нужный режим и дважды нажмите **Play.cmd**. Для первого запуска нужны Windows 10/11 x64 и интернет. Скрипт скачивает с GitHub только выбранную игру, проверяет контрольные суммы и помещает архив и игру в подпапку Windows. Храните папку в месте, куда разрешено записывать файлы. Дальше можно запускать без сети. Если скрипты отключены, используйте прямые ссылки в таблице.
+
+**EN** If you used **Code → Download ZIP**, extract the folder, open an effort folder and double-click **Play.cmd**. The first run needs Windows 10/11 x64 and internet access. This launcher downloads only the selected game from GitHub, checks its hashes and puts the archive and game in the Windows subfolder. Keep the folder in a writable location. Later launches work offline. If scripts are disabled, use the direct links in the table.
+
 ## Версии и языки · Builds and languages
 
 Игры работают без установки Godot и Blender. Инструкции на двух языках есть и в каждом архиве в файле **START-RU-EN.txt**. Интерфейсы сохранены как в ролике. Low и Medium в основном на английском, остальные пять — преимущественно на русском.
@@ -57,6 +63,18 @@ No Godot or Blender installation is required. Each ZIP includes a bilingual **ST
 | Гонка | Race | Настройки | Settings |
 | Старт | Start | Параметры | Options |
 | Назад | Back | Выход | Exit |
+
+## Кадры из игр · In-game screenshots
+
+| [Low](Low/) | [Medium](Medium/) | [High](High/) |
+|---|---|---|
+| ![Sierra](Low/screenshot.jpg) | ![Vela Coast](Medium/screenshot.jpg) | ![Daybreak](High/screenshot.jpg) |
+| [Extra High](Extra-High/) | [Max](Max/) | [Ultra](Ultra/) |
+| ![Solara](Extra-High/screenshot.jpg) | ![Skylane](Max/screenshot.jpg) | ![Ridgeway](Ultra/screenshot.jpg) |
+
+**[Persistent · Linefall](Persistent/)**
+
+[![Linefall](Persistent/screenshot.jpg)](Persistent/)
 
 ## Использование и авторство · Use and credit
 

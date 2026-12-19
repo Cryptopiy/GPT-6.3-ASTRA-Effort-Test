@@ -1,11 +1,13 @@
 *
 !*/
 !.gitignore
+!.gitattributes
 !README.md
 !LICENSE
 !SHA256SUMS.txt
 !NOTICE.md
-!Start.cmd
 !licenses/*.txt
 !*/Play.cmd
+!*/screenshot.jpg
 !*/Poly-Haven.txt
+**/Windows/
