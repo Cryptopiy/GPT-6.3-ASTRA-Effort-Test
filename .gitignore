@@ -1,0 +1,11 @@
+*
+!*/
+!.gitignore
+!README.md
+!LICENSE
+!SHA256SUMS.txt
+!NOTICE.md
+!Start.cmd
+!licenses/*.txt
+!*/Play.cmd
+!*/Poly-Haven.txt
