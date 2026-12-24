@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Brava"
+kind = "Ралли"
+grade = "A"
+paint = Color(0.9333333333333333,0.9333333333333333,0.9176470588235294,1)
+layout = "AWD"
+mass = 1260
+power = 321
+vmax = 225
+traction = 1.13
+loose = 1.42
+suspension = 11
+cylinders = 4
+lock = 39
+roof = 1.48
+
+bias = 0.61
+aero = 0.00025
+gears = PackedFloat32Array(3.57, 2.41, 1.79, 1.4, 1.13, 0.93)
+surfaces = PackedFloat32Array(1, 0.97, 0.69, 0.62, 0.51, 0.45)
+torque = PackedFloat32Array(0.74, 0.91, 1, 0.89)

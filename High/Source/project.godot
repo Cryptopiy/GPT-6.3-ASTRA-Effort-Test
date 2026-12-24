@@ -1,0 +1,28 @@
+config_version=5
+[application]
+config/name="DAYBREAK | Costa Alba"
+config/icon="res://daybreak.svg"
+boot_splash/bg_color=Color(0.067, 0.11, 0.169, 1)
+boot_splash/show_image=false
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="DaybreakCostaAlba"
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+[rendering]
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/screen_space_aa=1
+textures/default_filters/anisotropic_filtering_level=3
+lights_and_shadows/directional_shadow/size=4096
+textures/default_filters/use_nearest_mipmap_filter=false
+[filesystem]
+import/blender/enabled=false
+[physics]
+common/physics_ticks_per_second=120

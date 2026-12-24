@@ -1,0 +1,20 @@
+extends Resource
+@export var title:String
+@export var kind:String
+@export var grade:String
+@export var paint:Color
+@export var layout:String
+@export var mass:float
+@export var power:float
+@export var vmax:float
+@export var traction:float
+@export var loose:float
+@export var suspension:float
+@export var cylinders:int
+@export var lock:float
+@export var roof:float
+@export var bias:float=.61
+@export var aero:float=.00025
+@export var gears:PackedFloat32Array
+@export var surfaces:PackedFloat32Array
+@export var torque:PackedFloat32Array

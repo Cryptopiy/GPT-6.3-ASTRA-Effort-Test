@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Linea"
+kind = "Гран-турер"
+grade = "S1"
+paint = Color(0.08627450980392157,0.592156862745098,0.5411764705882353,1)
+layout = "RWD"
+mass = 1580
+power = 542
+vmax = 304
+traction = 1.27
+loose = 0.9
+suspension = 14
+cylinders = 8
+lock = 32
+roof = 1.33
+
+bias = 0.61
+aero = 0.00025
+gears = PackedFloat32Array(3.57, 2.41, 1.79, 1.4, 1.13, 0.93)
+surfaces = PackedFloat32Array(1, 0.97, 0.69, 0.62, 0.51, 0.45)
+torque = PackedFloat32Array(0.74, 0.91, 1, 0.89)

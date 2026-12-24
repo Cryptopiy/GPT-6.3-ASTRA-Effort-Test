@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Comet"
+kind = "Купе"
+grade = "S1"
+paint = Color(0.4196078431372549,0.29411764705882354,0.8509803921568627,1)
+layout = "RWD"
+mass = 1220
+power = 387
+vmax = 268
+traction = 1.22
+loose = 0.95
+suspension = 14
+cylinders = 6
+lock = 37
+roof = 1.31
+
+bias = 0.61
+aero = 0.00025
+gears = PackedFloat32Array(3.57, 2.41, 1.79, 1.4, 1.13, 0.93)
+surfaces = PackedFloat32Array(1, 0.97, 0.69, 0.62, 0.51, 0.45)
+torque = PackedFloat32Array(0.74, 0.91, 1, 0.89)

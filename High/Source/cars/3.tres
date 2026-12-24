@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Riot"
+kind = "Маслкар"
+grade = "S1"
+paint = Color(0.7411764705882353,0.1411764705882353,0.1843137254901961,1)
+layout = "RWD"
+mass = 1710
+power = 528
+vmax = 276
+traction = 1.03
+loose = 0.94
+suspension = 9
+cylinders = 8
+lock = 32
+roof = 1.35
+
+bias = 0.61
+aero = 0.00025
+gears = PackedFloat32Array(3.57, 2.41, 1.79, 1.4, 1.13, 0.93)
+surfaces = PackedFloat32Array(1, 0.97, 0.69, 0.62, 0.51, 0.45)
+torque = PackedFloat32Array(0.74, 0.91, 1, 0.89)
