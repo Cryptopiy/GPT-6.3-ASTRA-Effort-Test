@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 0,
+ "title": "Flick",
+ "role": "Хетчбэк",
+ "rank": "B 624",
+ "drive": "FWD",
+ "mass": 1130,
+ "hp": 211,
+ "top": 226,
+ "mu": 1.1,
+ "spring": 32272.799999999996,
+ "damper": 2864.522585667636,
+ "cyl": 4,
+ "lock": 32,
+ "down": 0.12,
+ "rpm": 6950,
+ "length": 3.88,
+ "width": 1.758,
+ "height": 1.485,
+ "belt": 0.954,
+ "radius": 0.317,
+ "axle": 1.25518,
+ "eye": -0.034600000000000186,
+ "paint": "ffd42d",
+ "com": 0.49747500000000006,
+ "bias": 0.628,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.87,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  1.1,
+  1.0835000000000001,
+  0.72,
+  0.6768,
+  0.504,
+  0.4572,
+  0.8723000000000001
+ ]
+}

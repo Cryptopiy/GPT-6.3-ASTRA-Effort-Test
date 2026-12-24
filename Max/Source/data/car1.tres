@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 1,
+ "title": "Linea",
+ "role": "Седан",
+ "rank": "C 540",
+ "drive": "FWD",
+ "mass": 1440,
+ "hp": 182,
+ "top": 214,
+ "mu": 1.03,
+ "spring": 37900.799999999996,
+ "damper": 3504.2908153291155,
+ "cyl": 4,
+ "lock": 31,
+ "down": 0.1,
+ "rpm": 6300,
+ "length": 4.71,
+ "width": 1.848,
+ "height": 1.454,
+ "belt": 0.995,
+ "radius": 0.337,
+ "axle": 1.46481,
+ "eye": -0.21160000000000023,
+ "paint": "4782ee",
+ "com": 0.48709,
+ "bias": 0.628,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.91,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  1.03,
+  1.01455,
+  0.68,
+  0.6392,
+  0.476,
+  0.4318,
+  0.81679
+ ]
+}

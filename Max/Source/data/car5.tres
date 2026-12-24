@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 5,
+ "title": "Sirocco",
+ "role": "Суперкар",
+ "rank": "S 927",
+ "drive": "AWD",
+ "mass": 1435,
+ "hp": 723,
+ "top": 342,
+ "mu": 1.32,
+ "spring": 52234.0,
+ "damper": 4106.74085489333,
+ "cyl": 10,
+ "lock": 33,
+ "down": 0.62,
+ "rpm": 8900,
+ "length": 4.584,
+ "width": 2.088,
+ "height": 1.172,
+ "belt": 0.852,
+ "radius": 0.357,
+ "axle": 1.4072879999999999,
+ "eye": -0.4515880000000001,
+ "paint": "c3c4c3",
+ "com": 0.39262,
+ "bias": 0.57,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.95,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  1.32,
+  1.3002,
+  0.62,
+  0.5828,
+  0.434,
+  0.3937,
+  1.0467600000000001
+ ]
+}

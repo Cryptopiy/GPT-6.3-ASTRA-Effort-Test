@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 3,
+ "title": "Comet",
+ "role": "Спорткупе",
+ "rank": "A 792",
+ "drive": "RWD",
+ "mass": 1280,
+ "hp": 387,
+ "top": 282,
+ "mu": 1.21,
+ "spring": 40140.8,
+ "damper": 3400.1079248753267,
+ "cyl": 6,
+ "lock": 36,
+ "down": 0.32,
+ "rpm": 8250,
+ "length": 4.364,
+ "width": 1.922,
+ "height": 1.285,
+ "belt": 0.904,
+ "radius": 0.344,
+ "axle": 1.32011,
+ "eye": 0.031099999999999905,
+ "paint": "28dfc9",
+ "com": 0.430475,
+ "bias": 0.57,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.87,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  1.21,
+  1.1918499999999999,
+  0.67,
+  0.6298,
+  0.469,
+  0.42545000000000005,
+  0.95953
+ ]
+}

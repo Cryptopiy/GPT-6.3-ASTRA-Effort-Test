@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 6,
+ "title": "Kite",
+ "role": "Ралли",
+ "rank": "A 784",
+ "drive": "AWD",
+ "mass": 1270,
+ "hp": 355,
+ "top": 244,
+ "mu": 1.13,
+ "spring": 33426.4,
+ "damper": 3090.589816297206,
+ "cyl": 4,
+ "lock": 38,
+ "down": 0.28,
+ "rpm": 7550,
+ "length": 4.174,
+ "width": 1.908,
+ "height": 1.454,
+ "belt": 0.991,
+ "radius": 0.341,
+ "axle": 1.3440280000000002,
+ "eye": -0.0722400000000003,
+ "paint": "3189ff",
+ "com": 0.48709,
+ "bias": 0.57,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.87,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  1.13,
+  1.1130499999999999,
+  1.08,
+  1.0152,
+  0.756,
+  0.6858000000000001,
+  0.8960899999999999
+ ]
+}

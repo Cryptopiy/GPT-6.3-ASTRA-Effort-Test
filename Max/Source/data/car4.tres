@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 4,
+ "title": "Velvet",
+ "role": "Гран-турер",
+ "rank": "S 831",
+ "drive": "RWD",
+ "mass": 1710,
+ "hp": 594,
+ "top": 315,
+ "mu": 1.2,
+ "spring": 55540.799999999996,
+ "damper": 4622.7331737404,
+ "cyl": 12,
+ "lock": 31,
+ "down": 0.42,
+ "rpm": 7850,
+ "length": 4.842,
+ "width": 2.024,
+ "height": 1.314,
+ "belt": 0.92,
+ "radius": 0.358,
+ "axle": 1.459863,
+ "eye": 0.08817799999999998,
+ "paint": "236e65",
+ "com": 0.44019,
+ "bias": 0.57,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.91,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  1.2,
+  1.182,
+  0.64,
+  0.6016,
+  0.44799999999999995,
+  0.40640000000000004,
+  0.9516
+ ]
+}

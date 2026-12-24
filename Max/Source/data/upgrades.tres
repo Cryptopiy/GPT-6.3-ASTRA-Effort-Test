@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "labels": [
+  "Двигатель",
+  "Шины",
+  "Подвеска",
+  "Тормоза",
+  "Облегчение",
+  "Аэродинамика"
+ ],
+ "gain": [
+  0.21,
+  0.137,
+  0.22,
+  0.235,
+  0.123,
+  0.68
+ ]
+}

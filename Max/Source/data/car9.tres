@@ -1,0 +1,55 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 9,
+ "title": "Mistral",
+ "role": "Родстер",
+ "rank": "D 485",
+ "drive": "RWD",
+ "mass": 884,
+ "hp": 122,
+ "top": 192,
+ "mu": 0.994,
+ "spring": 21905.52,
+ "damper": 2087.361273679283,
+ "cyl": 4,
+ "lock": 36,
+ "down": 0.06,
+ "rpm": 6500,
+ "length": 3.994,
+ "width": 1.652,
+ "height": 1.194,
+ "belt": 0.78,
+ "radius": 0.314,
+ "axle": 1.276083,
+ "eye": 0.48179799999999984,
+ "paint": "ac2736",
+ "com": 0.39999,
+ "bias": 0.57,
+ "gears": [
+  3.33,
+  1.97,
+  1.38,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.87,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  0.994,
+  0.97909,
+  0.74,
+  0.6956,
+  0.518,
+  0.4699,
+  0.788242
+ ]
+}

@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 2,
+ "title": "Bison",
+ "role": "Маслкар",
+ "rank": "A 748",
+ "drive": "RWD",
+ "mass": 1680,
+ "hp": 506,
+ "top": 275,
+ "mu": 1.04,
+ "spring": 44217.59999999999,
+ "damper": 4088.339284550634,
+ "cyl": 8,
+ "lock": 34,
+ "down": 0.16,
+ "rpm": 6500,
+ "length": 5.02,
+ "width": 1.996,
+ "height": 1.386,
+ "belt": 0.99,
+ "radius": 0.356,
+ "axle": 1.5813,
+ "eye": 0.03409999999999991,
+ "paint": "8331c0",
+ "com": 0.46431,
+ "bias": 0.57,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.95,
+  0.98,
+  1,
+  0.76
+ ],
+ "grip": [
+  1.04,
+  1.0244,
+  0.65,
+  0.611,
+  0.45499999999999996,
+  0.41275,
+  0.8247200000000001
+ ]
+}

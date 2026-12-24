@@ -1,0 +1,50 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "ids": [
+  "clear",
+  "cloudy",
+  "rain",
+  "fog",
+  "storm"
+ ],
+ "labels": [
+  "Ясно",
+  "Облачно",
+  "Дождь",
+  "Туман",
+  "Гроза"
+ ],
+ "sun": [
+  1,
+  0.58,
+  0.32,
+  0.48,
+  0.18
+ ],
+ "fog": [
+  0.00079,
+  0.00156,
+  0.0031,
+  0.009,
+  0.0049
+ ],
+ "wet": [
+  0,
+  0,
+  0.84,
+  0.23,
+  1
+ ],
+ "cloud": [
+  0.36,
+  0.69,
+  0.89,
+  0.73,
+  1
+ ]
+}

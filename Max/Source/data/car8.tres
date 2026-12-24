@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 8,
+ "title": "Dune",
+ "role": "Пикап",
+ "rank": "B 606",
+ "drive": "RWD",
+ "mass": 2230,
+ "hp": 391,
+ "top": 212,
+ "mu": 0.99,
+ "spring": 47454.4,
+ "damper": 4879.613011336041,
+ "cyl": 8,
+ "lock": 34,
+ "down": 0.125,
+ "rpm": 5600,
+ "length": 5.46,
+ "width": 2.108,
+ "height": 1.827,
+ "belt": 1.23,
+ "radius": 0.428,
+ "axle": 1.80453,
+ "eye": -0.14998,
+ "paint": "ff862e",
+ "com": 0.6120450000000001,
+ "bias": 0.57,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.95,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  0.99,
+  0.97515,
+  0.93,
+  0.8742,
+  0.651,
+  0.59055,
+  0.78507
+ ]
+}

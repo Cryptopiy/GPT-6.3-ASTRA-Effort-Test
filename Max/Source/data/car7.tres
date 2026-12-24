@@ -1,0 +1,57 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+data = {
+ "id": 7,
+ "title": "Atlas",
+ "role": "Внедорожник",
+ "rank": "B 652",
+ "drive": "AWD",
+ "mass": 2090,
+ "hp": 379,
+ "top": 211,
+ "mu": 1.01,
+ "spring": 46230.8,
+ "damper": 4662.657909379584,
+ "cyl": 6,
+ "lock": 35,
+ "down": 0.1,
+ "rpm": 5900,
+ "length": 4.84,
+ "width": 2.008,
+ "height": 1.87,
+ "belt": 1.217,
+ "radius": 0.425,
+ "axle": 1.5246,
+ "eye": -0.2163600000000001,
+ "paint": "b0cbd7",
+ "com": 0.6264500000000001,
+ "bias": 0.57,
+ "gears": [
+  3.98,
+  2.69,
+  1.92,
+  1.49,
+  1.205,
+  1.0
+ ],
+ "torque": [
+  0.75,
+  0.91,
+  0.98,
+  1,
+  0.88
+ ],
+ "grip": [
+  1.01,
+  0.99485,
+  1.01,
+  0.9493999999999999,
+  0.707,
+  0.64135,
+  0.80093
+ ]
+}
