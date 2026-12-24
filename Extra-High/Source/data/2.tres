@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+values = {
+ "name": "Mamba",
+ "body": "muscle",
+ "paint": "9f55ee",
+ "length": 4.93,
+ "width": 1.96,
+ "belt": 0.99,
+ "roof": 1.38,
+ "wheel": 0.366,
+ "wb": 2.9299999999999997,
+ "ct": 0.21,
+ "rating": "A 731",
+ "drive": "RWD",
+ "mass": 1740,
+ "kw": 433,
+ "vmax": 279,
+ "grip": 1.02,
+ "off": 0.53,
+ "cg": 0.54,
+ "lock": 36,
+ "redline": 6200,
+ "cyl": 8,
+ "tone": 0.68,
+ "ratios": [
+  0.32,
+  0.535,
+  0.775,
+  1.035
+ ],
+ "torque": [
+  0.61,
+  0.86,
+  1.0,
+  0.98,
+  0.81
+ ],
+ "spring": 10.84,
+ "damper": 0.9072,
+ "aero": 0.0015606,
+ "bias": 0.5686,
+ "traction": [
+  1,
+  0.96,
+  0.7595999999999999,
+  0.6708,
+  0.529,
+  0.4596,
+  0.785
+ ]
+}

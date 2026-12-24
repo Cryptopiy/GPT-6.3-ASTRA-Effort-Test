@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+values = {
+ "name": "Roca",
+ "body": "rally",
+ "paint": "edf4ff",
+ "length": 4.14,
+ "width": 1.88,
+ "belt": 1.01,
+ "roof": 1.48,
+ "wheel": 0.36,
+ "wb": 2.63,
+ "ct": 0.4,
+ "rating": "A 770",
+ "drive": "AWD",
+ "mass": 1250,
+ "kw": 295,
+ "vmax": 248,
+ "grip": 1.13,
+ "off": 1.09,
+ "cg": 0.51,
+ "lock": 40,
+ "redline": 7900,
+ "cyl": 4,
+ "tone": 1.17,
+ "ratios": [
+  0.262,
+  0.406,
+  0.565,
+  0.704,
+  0.858,
+  1.035
+ ],
+ "torque": [
+  0.61,
+  0.86,
+  1.0,
+  0.98,
+  0.81
+ ],
+ "spring": 11.459999999999999,
+ "damper": 0.9168000000000001,
+ "aero": 0.0019153499999999997,
+ "bias": 0.5659000000000001,
+ "traction": [
+  1,
+  0.96,
+  0.9388000000000001,
+  0.8724000000000001,
+  0.6970000000000001,
+  0.6388,
+  0.785
+ ]
+}

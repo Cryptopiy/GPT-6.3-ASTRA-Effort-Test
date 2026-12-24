@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+values = {
+ "name": "Sirocco",
+ "body": "gt",
+ "paint": "17519a",
+ "length": 4.88,
+ "width": 2.02,
+ "belt": 0.91,
+ "roof": 1.31,
+ "wheel": 0.36,
+ "wb": 2.9299999999999997,
+ "ct": 0.06,
+ "rating": "S 841",
+ "drive": "RWD",
+ "mass": 1640,
+ "kw": 504,
+ "vmax": 318,
+ "grip": 1.24,
+ "off": 0.5,
+ "cg": 0.48,
+ "lock": 31,
+ "redline": 7600,
+ "cyl": 8,
+ "tone": 0.89,
+ "ratios": [
+  0.262,
+  0.406,
+  0.565,
+  0.704,
+  0.858,
+  1.035
+ ],
+ "torque": [
+  0.61,
+  0.86,
+  1.0,
+  0.98,
+  0.81
+ ],
+ "spring": 12.080000000000002,
+ "damper": 0.9264000000000001,
+ "aero": 0.0023064,
+ "bias": 0.5632,
+ "traction": [
+  1,
+  0.96,
+  0.75,
+  0.6599999999999999,
+  0.52,
+  0.44999999999999996,
+  0.785
+ ]
+}

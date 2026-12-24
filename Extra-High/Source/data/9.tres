@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+values = {
+ "name": "Luna",
+ "body": "open",
+ "paint": "ffedb3",
+ "length": 3.92,
+ "width": 1.7,
+ "belt": 0.81,
+ "roof": 1.19,
+ "wheel": 0.32,
+ "wb": 2.44,
+ "ct": 0.25,
+ "rating": "D 345",
+ "drive": "RWD",
+ "mass": 920,
+ "kw": 82,
+ "vmax": 171,
+ "grip": 0.9,
+ "off": 0.61,
+ "cg": 0.45,
+ "lock": 41,
+ "redline": 5900,
+ "cyl": 4,
+ "tone": 0.91,
+ "ratios": [
+  0.32,
+  0.535,
+  0.775,
+  1.035
+ ],
+ "torque": [
+  0.61,
+  0.86,
+  1.0,
+  0.98,
+  0.81
+ ],
+ "spring": 10.899999999999999,
+ "damper": 0.936,
+ "aero": 0.0012150000000000002,
+ "bias": 0.5605,
+ "traction": [
+  1,
+  0.96,
+  0.7852,
+  0.6996,
+  0.5529999999999999,
+  0.48519999999999996,
+  0.785
+ ]
+}

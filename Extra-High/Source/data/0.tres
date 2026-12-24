@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+values = {
+ "name": "Brio",
+ "body": "hatch",
+ "paint": "ffbd24",
+ "length": 3.83,
+ "width": 1.75,
+ "belt": 0.97,
+ "roof": 1.49,
+ "wheel": 0.31,
+ "wb": 2.48,
+ "ct": 0.32,
+ "rating": "C 482",
+ "drive": "FWD",
+ "mass": 1170,
+ "kw": 151,
+ "vmax": 207,
+ "grip": 1.04,
+ "off": 0.72,
+ "cg": 0.48,
+ "lock": 36,
+ "redline": 6600,
+ "cyl": 4,
+ "tone": 1.04,
+ "ratios": [
+  0.262,
+  0.406,
+  0.565,
+  0.704,
+  0.858,
+  1.035
+ ],
+ "torque": [
+  0.61,
+  0.86,
+  1.0,
+  0.98,
+  0.81
+ ],
+ "spring": 11.280000000000001,
+ "damper": 0.9264000000000001,
+ "aero": 0.0016224000000000002,
+ "bias": 0.5632,
+ "traction": [
+  1,
+  0.96,
+  0.8204,
+  0.7392,
+  0.586,
+  0.5204,
+  0.785
+ ]
+}

@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+values = {
+ "name": "Sierra",
+ "body": "suv",
+ "paint": "78a64c",
+ "length": 4.61,
+ "width": 2.03,
+ "belt": 1.24,
+ "roof": 1.88,
+ "wheel": 0.43,
+ "wb": 2.7800000000000002,
+ "ct": 0.55,
+ "rating": "B 577",
+ "drive": "AWD",
+ "mass": 2200,
+ "kw": 291,
+ "vmax": 208,
+ "grip": 0.98,
+ "off": 1.2,
+ "cg": 0.8,
+ "lock": 36,
+ "redline": 6000,
+ "cyl": 6,
+ "tone": 0.77,
+ "ratios": [
+  0.262,
+  0.406,
+  0.565,
+  0.704,
+  0.858,
+  1.035
+ ],
+ "torque": [
+  0.61,
+  0.86,
+  1.0,
+  0.98,
+  0.81
+ ],
+ "spring": 9.12,
+ "damper": 0.8240000000000001,
+ "aero": 0.0014406,
+ "bias": 0.592,
+ "traction": [
+  1,
+  0.96,
+  0.974,
+  0.9119999999999999,
+  0.73,
+  0.6739999999999999,
+  0.785
+ ]
+}

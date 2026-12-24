@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://code/spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+values = {
+ "name": "Linea",
+ "body": "saloon",
+ "paint": "448cf9",
+ "length": 4.74,
+ "width": 1.86,
+ "belt": 1.03,
+ "roof": 1.48,
+ "wheel": 0.337,
+ "wb": 2.82,
+ "ct": 0.43,
+ "rating": "B 524",
+ "drive": "FWD",
+ "mass": 1480,
+ "kw": 211,
+ "vmax": 227,
+ "grip": 1.06,
+ "off": 0.66,
+ "cg": 0.52,
+ "lock": 34,
+ "redline": 6650,
+ "cyl": 4,
+ "tone": 0.87,
+ "ratios": [
+  0.262,
+  0.406,
+  0.565,
+  0.704,
+  0.858,
+  1.035
+ ],
+ "torque": [
+  0.61,
+  0.86,
+  1.0,
+  0.98,
+  0.81
+ ],
+ "spring": 11.120000000000001,
+ "damper": 0.9136000000000001,
+ "aero": 0.0016854000000000003,
+ "bias": 0.5668,
+ "traction": [
+  1,
+  0.96,
+  0.8012,
+  0.7176,
+  0.5680000000000001,
+  0.5012,
+  0.785
+ ]
+}
