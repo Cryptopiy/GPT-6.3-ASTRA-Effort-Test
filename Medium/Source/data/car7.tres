@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Atlas"
+category = "B"
+drive = "AWD"
+mass = 2010
+power = 351
+limit = 227
+grip = 0.84
+steering = 0.83
+dirt = 0.94
+color = Color(0.9137254901960784,0.3803921568627451,0.21568627450980393,1)
+tone = 0.61
+spring = 32400
+damper = 3660
+roll_bar = 0.36
+brake_bias = 0.65
+cg = 0.77
+aero = 0.14

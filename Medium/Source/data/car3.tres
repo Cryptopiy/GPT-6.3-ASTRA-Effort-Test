@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Rook"
+category = "A"
+drive = "RWD"
+mass = 1780
+power = 460
+limit = 273
+grip = 0.87
+steering = 0.94
+dirt = 0.58
+color = Color(0.9019607843137255,0.6862745098039216,0.19215686274509805,1)
+tone = 0.56
+spring = 37000
+damper = 3600
+roll_bar = 0.44
+brake_bias = 0.62
+cg = 0.49
+aero = 0.22

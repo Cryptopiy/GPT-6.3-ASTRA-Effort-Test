@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Vento"
+category = "S"
+drive = "RWD"
+mass = 1610
+power = 505
+limit = 325
+grip = 1.08
+steering = 0.93
+dirt = 0.64
+color = Color(0.48627450980392156,0.34901960784313724,0.7490196078431373,1)
+tone = 0.93
+spring = 41000
+damper = 3760
+roll_bar = 0.71
+brake_bias = 0.59
+cg = 0.45
+aero = 0.34

@@ -1,0 +1,20 @@
+extends Resource
+@export var title:String
+@export var category:String
+@export var drive:String
+@export var mass:float
+@export var power:float
+@export var limit:float
+@export var grip:float
+@export var steering:float
+@export var dirt:float
+@export var color:Color
+@export var tone:float
+@export var spring:float=32000
+@export var damper:float=3350
+@export var roll_bar:float=0.55
+@export var brake_bias:float=0.61
+@export var cg:float=0.48
+@export var aero:float=0.27
+@export var gears:PackedFloat32Array=PackedFloat32Array([3.65,2.61,1.94,1.5,1.22,1.0])
+@export var torque:PackedFloat32Array=PackedFloat32Array([0.74,0.94,1,0.96,0.83])

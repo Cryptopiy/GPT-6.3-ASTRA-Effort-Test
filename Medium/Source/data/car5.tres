@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Flux"
+category = "X"
+drive = "AWD"
+mass = 1340
+power = 621
+limit = 358
+grip = 1.22
+steering = 1.06
+dirt = 0.61
+color = Color(0.34509803921568627,0.8745098039215686,0.5176470588235295,1)
+tone = 1.32
+spring = 49000
+damper = 4300
+roll_bar = 0.86
+brake_bias = 0.55
+cg = 0.38
+aero = 0.64

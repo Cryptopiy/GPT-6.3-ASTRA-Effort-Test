@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Corsa"
+category = "S"
+drive = "RWD"
+mass = 1320
+power = 440
+limit = 305
+grip = 1.15
+steering = 1.02
+dirt = 0.62
+color = Color(0.78,0.785,0.79,1)
+tone = 1.1
+spring = 41000
+damper = 3800
+roll_bar = 0.72
+brake_bias = 0.56
+cg = 0.42
+aero = 0.44

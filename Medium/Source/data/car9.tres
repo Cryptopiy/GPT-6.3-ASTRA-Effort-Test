@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Lido"
+category = "C"
+drive = "RWD"
+mass = 880
+power = 130
+limit = 192
+grip = 0.91
+steering = 1.16
+dirt = 0.68
+color = Color(0.9176470588235294,0.8431372549019608,0.6509803921568628,1)
+tone = 0.86
+spring = 24700
+damper = 2280
+roll_bar = 0.48
+brake_bias = 0.58
+cg = 0.43
+aero = 0.12

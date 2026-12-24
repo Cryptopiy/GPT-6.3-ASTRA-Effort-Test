@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Linea"
+category = "C"
+drive = "FWD"
+mass = 1510
+power = 194
+limit = 223
+grip = 0.92
+steering = 0.96
+dirt = 0.65
+color = Color(0.28627450980392155,0.43529411764705883,0.9333333333333333,1)
+tone = 0.78
+spring = 32500
+damper = 3200
+roll_bar = 0.5
+brake_bias = 0.63
+cg = 0.5
+aero = 0.18

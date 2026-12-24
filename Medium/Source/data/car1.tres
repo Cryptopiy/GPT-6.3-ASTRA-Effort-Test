@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Pico"
+category = "B"
+drive = "FWD"
+mass = 1060
+power = 174
+limit = 218
+grip = 0.95
+steering = 1.13
+dirt = 0.68
+color = Color(0.19607843137254902,0.7490196078431373,0.7411764705882353,1)
+tone = 0.88
+spring = 30500
+damper = 2800
+roll_bar = 0.48
+brake_bias = 0.64
+cg = 0.52
+aero = 0.19

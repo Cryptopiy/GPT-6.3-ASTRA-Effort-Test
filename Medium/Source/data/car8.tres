@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Bison"
+category = "B"
+drive = "AWD"
+mass = 2250
+power = 396
+limit = 236
+grip = 0.79
+steering = 0.78
+dirt = 0.91
+color = Color(0.23529411764705882,0.6274509803921569,0.5333333333333333,1)
+tone = 0.59
+spring = 33600
+damper = 4120
+roll_bar = 0.3
+brake_bias = 0.65
+cg = 0.8
+aero = 0.1

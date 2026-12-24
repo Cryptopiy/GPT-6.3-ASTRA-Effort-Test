@@ -1,0 +1,21 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/spec.gd" id="1"]
+[resource]
+script = ExtResource("1")
+title = "Terra"
+category = "A"
+drive = "AWD"
+mass = 1230
+power = 340
+limit = 255
+grip = 1.02
+steering = 1.14
+dirt = 0.97
+color = Color(0.13333333333333333,0.37254901960784315,0.9176470588235294,1)
+tone = 1.02
+spring = 30500
+damper = 3330
+roll_bar = 0.52
+brake_bias = 0.6
+cg = 0.55
+aero = 0.32
