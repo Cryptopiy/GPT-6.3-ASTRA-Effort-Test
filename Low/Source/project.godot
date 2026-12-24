@@ -1,0 +1,15 @@
+config_version=5
+[application]
+config/name="Sierra • Afterglow"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+[physics]
+common/physics_ticks_per_second=90
+[rendering]
+renderer/rendering_method="forward_plus"
+lights_and_shadows/directional_shadow/size=2048
+[filesystem]
+import/blender/enabled=false
