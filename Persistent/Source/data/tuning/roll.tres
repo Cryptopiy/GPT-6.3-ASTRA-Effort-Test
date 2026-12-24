@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TuningSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/tuning_spec.gd" id="1_spec"]
+
+[resource]
+script = ExtResource("1_spec")
+title = "Стабилизатор"
+minimum = 0.5
+maximum = 1.6
+step = 0.05
+standard = 1.0
+units = "×"
+key = "roll"

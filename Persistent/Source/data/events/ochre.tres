@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EventSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/event_spec.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+key = "ochre"
+title = "Охра"
+kind = "drift"
+road = 0
+distance = 2218
+length = 966
+dir = 1
+side = 0
+gold = 2860
+checkpoint = 75

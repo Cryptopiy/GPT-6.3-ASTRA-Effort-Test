@@ -1,0 +1,11 @@
+home('LinenHouse',108,3,10.5,7.83,2,2.267,'Linen','Oasis','Tile',False,0)
+home('Bakery',124,3,9.685,8.19,2,2.704,'Nacre','Bordeaux','Fired',True,1)
+home('Chalet',142,3,10.382,8.937,2,4.096,'Chalk','Moss','Snow',True,2)
+home('Seahouse',158,3,7.269,8.028,3,2.094,'Oyster','Seafarer','Tile',False,3)
+home('CoralHouse',109,19,8.076,7.854,2,2.572,'Peach','Oasis','Terracotta',True,3)
+home('Cottage',124,19,10.827,7.126,1,2.619,'Chalk','Seafarer','Terracotta',False,0)
+belltower()
+save()
+group_photo('hamlet',[('Chalet',-22,9,1.),('LinenHouse',-10,9,1.),('Campana',1,11,1.),('Seahouse',10,9,1.),('CoralHouse',19,9,1.),('Bakery',7,-6,1.),('Cottage',-8,-6,1.)],76.2,14.983,.225,.278)
+group_photo('ruelle',[('Bakery',-10,0,1.),('LinenHouse',2,0,1.),('Seahouse',12.,0,1.)],33.6,5.431,.18,.202)
+

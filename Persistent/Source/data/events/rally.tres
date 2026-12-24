@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EventSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/event_spec.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+key = "rally"
+title = "Ралли «Шафран»"
+kind = "race"
+road = 6
+distance = 87
+length = 2197
+dir = 1
+side = 0
+gold = 76
+checkpoint = 140

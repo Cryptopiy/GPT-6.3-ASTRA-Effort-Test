@@ -1,0 +1,50 @@
+; LINEFALL. Godot 4.7
+config_version=5
+
+[application]
+config/name="LINEFALL"
+config/description="Долина ветров"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+boot_splash/bg_color=Color(0.043137, 0.105882, 0.160784, 1)
+boot_splash/show_image=true
+boot_splash/image="res://art/launch.png"
+boot_splash/fullsize=true
+config/icon="res://art/linefall.svg"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Linefall"
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/subwindows/embed_subwindows=true
+
+[editor]
+movie_writer/video_quality=0.96
+movie_writer/fps=30
+
+[filesystem]
+import/blender/enabled=false
+
+[physics]
+common/physics_ticks_per_second=100
+common/max_physics_steps_per_frame=10
+3d/physics_engine="Jolt Physics"
+3d/default_gravity=9.81
+
+[rendering]
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="mobile"
+textures/default_filters/anisotropic_filtering_level=3
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+environment/ssao/quality=2
+environment/ssao/half_size=true
+environment/ssr/roughness_quality=1
+textures/default_filters/texture_mipmap_filter=1
+anti_aliasing/quality/screen_space_aa=0
+environment/defaults/default_clear_color=Color(0.22,0.45,0.69,1)

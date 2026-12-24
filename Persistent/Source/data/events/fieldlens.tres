@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EventSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/event_spec.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+key = "fieldlens"
+title = "Белые крылья"
+kind = "photo"
+road = 1
+distance = 2259
+length = 0
+dir = 1
+side = 0
+gold = 1
+checkpoint = 0

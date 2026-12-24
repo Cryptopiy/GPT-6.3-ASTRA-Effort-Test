@@ -1,0 +1,7 @@
+# Optional authoring dependencies. Tested on Python 3.12.
+numpy==2.5.5
+scipy==1.17.0
+shapely==2.2.0
+Pillow==13.0.0
+mcp==1.30.0
+mcp-for-blender==2.5.2
