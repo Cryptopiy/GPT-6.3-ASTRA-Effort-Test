@@ -1,0 +1,37 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/car_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "Titan"
+tier = "C"
+drive = "AWD"
+color = Color(0.8275, 0.3137, 0.2627, 1)
+model_path = "res://assets/imported/cars/8.glb"
+dimensions = Vector3(2.04, 1.9, 5.45)
+half_base = 1.69
+radius = 0.417
+cockpit = Vector3(-0.408, 1.65, -0.28)
+mass = 2360.0
+power = 312.0
+top_speed = 197.0
+redline = 6250.0
+tone = 0.72
+center = Vector3(0, 0.61, -0.15)
+torque = PackedFloat32Array(241.5413, 346.3611, 410.1644, 442.0661, 455.7383, 451.1809, 432.9514, 401.0497, 355.4759)
+ratios = PackedFloat32Array(3.55, 3.67, 2.19, 1.43, 1.0, 0.76)
+final_drive = 6.2475
+front_split = 0.33
+lsd = 0.65
+steer_lock = 37.0
+spring = 43000.0
+damping = 6200.0
+travel = 0.31
+bar = 13000.0
+brake_g = 0.95
+bias = 0.63
+drag = 0.76
+downforce = 0.2
+grip = PackedFloat32Array(0.935, 0.9163, 0.8509, 0.8415, 0.748, 0.748)
+tail = 0.94

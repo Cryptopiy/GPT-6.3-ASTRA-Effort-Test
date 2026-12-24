@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/car_surface.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+names = PackedStringArray("asphalt", "concrete", "dirt", "gravel", "grass", "sand")
+wet_grip = PackedFloat32Array(0.76, 0.74, 0.69, 0.78, 0.62, 1.06)
+resistance = PackedFloat32Array(0.011, 0.013, 0.031, 0.035, 0.064, 0.090)
+lateral_stiffness = PackedFloat32Array(13.5, 12.7, 8.2, 8.4, 7.0, 6.1)
+rear_sliding = PackedFloat32Array(0.79, 0.77, 0.72, 0.72, 0.69, 0.66)

@@ -1,0 +1,37 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/car_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "Lyra"
+tier = "S"
+drive = "AWD"
+color = Color(0.4784, 0.3451, 0.6745, 1)
+model_path = "res://assets/imported/cars/4.glb"
+dimensions = Vector3(1.98, 1.32, 4.92)
+half_base = 1.465
+radius = 0.349
+cockpit = Vector3(-0.396, 1.11, 0.39)
+mass = 1780.0
+power = 548.0
+top_speed = 308.0
+redline = 7500.0
+tone = 1.32
+center = Vector3(0, 0.405, -0.08)
+torque = PackedFloat32Array(255.3625, 402.196, 536.2614, 619.2542, 638.4064, 625.6382, 609.6781, 587.3339, 520.3012)
+ratios = PackedFloat32Array(3.3, 3.64, 2.32, 1.73, 1.36, 1.11, 0.93, 0.78)
+final_drive = 3.9103
+front_split = 0.36
+lsd = 0.6
+steer_lock = 32.0
+spring = 53000.0
+damping = 5800.0
+travel = 0.17
+bar = 24000.0
+brake_g = 1.29
+bias = 0.58
+drag = 0.4
+downforce = 0.72
+grip = PackedFloat32Array(1.27, 1.2446, 0.8128, 0.8255, 0.6604, 0.5588)
+tail = 0.975

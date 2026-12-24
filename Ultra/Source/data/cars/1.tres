@@ -1,0 +1,37 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/car_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "Oris"
+tier = "C"
+drive = "FWD"
+color = Color(0.4392, 0.5412, 0.702, 1)
+model_path = "res://assets/imported/cars/1.glb"
+dimensions = Vector3(1.84, 1.46, 4.77)
+half_base = 1.405
+radius = 0.334
+cockpit = Vector3(-0.368, 1.22, 0.08)
+mass = 1480.0
+power = 168.0
+top_speed = 205.0
+redline = 6400.0
+tone = 0.86
+center = Vector3(0, 0.45, -0.16)
+torque = PackedFloat32Array(91.7418, 144.4933, 192.6578, 222.4738, 229.3545, 224.7674, 219.0335, 211.0061, 186.9239)
+ratios = PackedFloat32Array(3.2, 3.5, 2.08, 1.41, 1.04, 0.81)
+final_drive = 4.6201
+front_split = 1.0
+lsd = 0.32
+steer_lock = 34.0
+spring = 34000.0
+damping = 4300.0
+travel = 0.2
+bar = 12000.0
+brake_g = 0.98
+bias = 0.635
+drag = 0.45
+downforce = 0.16
+grip = PackedFloat32Array(0.98, 0.9604, 0.6762, 0.686, 0.5586, 0.4704)
+tail = 0.96

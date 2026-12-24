@@ -1,0 +1,37 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/car_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "Trek"
+tier = "A"
+drive = "AWD"
+color = Color(0.2353, 0.4196, 0.8784, 1)
+model_path = "res://assets/imported/cars/6.glb"
+dimensions = Vector3(1.9, 1.44, 4.14)
+half_base = 1.285
+radius = 0.347
+cockpit = Vector3(-0.38, 1.2, 0.04)
+mass = 1340.0
+power = 332.0
+top_speed = 232.0
+redline = 7900.0
+tone = 1.12
+center = Vector3(0, 0.44, -0.03)
+torque = PackedFloat32Array(146.8753, 231.3287, 308.4382, 356.1727, 367.1884, 359.8446, 350.6649, 337.8133, 299.2585)
+ratios = PackedFloat32Array(3.48, 3.45, 2.32, 1.74, 1.39, 1.15, 0.97)
+final_drive = 4.3718
+front_split = 0.46
+lsd = 0.86
+steer_lock = 39.0
+spring = 36000.0
+damping = 4620.0
+travel = 0.245
+bar = 12000.0
+brake_g = 1.16
+bias = 0.59
+drag = 0.51
+downforce = 0.72
+grip = PackedFloat32Array(1.13, 1.1074, 1.1142, 1.0735, 0.9153, 0.8136)
+tail = 0.91

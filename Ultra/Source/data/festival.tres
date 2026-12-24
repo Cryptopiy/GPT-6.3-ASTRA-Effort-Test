@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/event_book.gd" id="1"]
+[resource]
+script=ExtResource("1")
+challenges=Array[Dictionary]([
+{"kind":"trap","label":"Фоторадар","road":0,"start":440,"length":0},
+{"kind":"zone","label":"Речной экспресс","road":1,"start":105,"length":1510},
+{"kind":"drift","label":"Дым над скалами","road":0,"start":20700,"length":1180},
+{"kind":"jump","label":"Красный трамплин","road":8,"start":195,"length":124},
+{"kind":"race","label":"Спринт долины","road":0,"start":1150,"length":4410},
+{"kind":"trial","label":"Большое кольцо","road":0,"start":6200,"length":-1},
+{"kind":"race","label":"Ралли у маяка","road":7,"start":70,"length":870},
+{"kind":"race","label":"Гонка по гребню","road":4,"start":90,"length":1080},
+{"kind":"trap","label":"Морская миля","road":0,"start":13250,"length":0},
+{"kind":"drift","label":"На шпильках","road":3,"start":410,"length":870},
+{"kind":"zone","label":"Линия прилива","road":0,"start":12000,"length":1480},
+{"kind":"board","label":"Поля","road":10,"start":211,"length":0},
+{"kind":"board","label":"Порт","road":6,"start":350,"length":0},
+{"kind":"board","label":"Каньон","road":12,"start":730,"length":0},
+{"kind":"board","label":"Перевал","road":14,"start":460,"length":0},
+{"kind":"photo","label":"Карточка с моря","road":0,"start":12800,"length":0},
+{"kind":"photo","label":"Высокое небо","road":0,"start":19100,"length":0},
+{"kind":"find","label":"Забытая Mira","road":17,"start":470,"length":0},
+{"kind":"cross","label":"Срезка по полям","road":17,"start":97,"length":727}
+])

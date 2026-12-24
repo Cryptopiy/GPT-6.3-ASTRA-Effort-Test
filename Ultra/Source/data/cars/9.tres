@@ -1,0 +1,37 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/car_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "Mira"
+tier = "D"
+drive = "RWD"
+color = Color(0.0784, 0.4745, 0.3882, 1)
+model_path = "res://assets/imported/cars/9.glb"
+dimensions = Vector3(1.68, 1.17, 3.89)
+half_base = 1.185
+radius = 0.306
+cockpit = Vector3(-0.336, 1.05, 0.32)
+mass = 925.0
+power = 110.0
+top_speed = 181.0
+redline = 5900.0
+tone = 0.96
+center = Vector3(0, 0.375, -0.04)
+torque = PackedFloat32Array(90.2106, 129.3586, 153.1878, 165.1024, 170.2086, 168.5066, 161.6982, 149.7836, 132.7627)
+ratios = PackedFloat32Array(3.17, 3.11, 1.95, 1.32, 1.0)
+final_drive = 3.5798
+front_split = 0.0
+lsd = 0.23
+steer_lock = 38.0
+spring = 22000.0
+damping = 3180.0
+travel = 0.2
+bar = 7000.0
+brake_g = 0.91
+bias = 0.59
+drag = 0.485
+downforce = 0.09
+grip = PackedFloat32Array(0.915, 0.8967, 0.6131, 0.6313, 0.485, 0.4026)
+tail = 0.89

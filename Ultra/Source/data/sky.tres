@@ -1,0 +1,9 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/preset.gd" id="1"]
+[resource]
+script=ExtResource("1")
+ids=PackedStringArray("clear","cloudy","rain","fog","storm")
+labels=PackedStringArray("Ясно","Облачно","Дождь","Туман","Гроза")
+cover=PackedFloat32Array(0.08,0.69,0.8,0.56,0.96)
+visibility=PackedFloat32Array(0.00067,0.00115,0.0031,0.009,0.0042)
+grip_loss=PackedFloat32Array(0,0.04,0.77,0.23,1)
