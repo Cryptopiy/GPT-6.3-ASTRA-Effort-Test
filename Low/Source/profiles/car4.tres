@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3]
+[ext_resource path="res://handling.gd" type="Script" id="1"]
+[resource]
+script = ExtResource("1")
+mass = 1230
+power_kw = 272
+grip = 1.1
+top = 241
+drive = "RWD"
+offroad = 0.44
+lock = 1.7066666666666666
+braking = 13.54
+spring = 70.4
+aero = 0.19
+gearing = PackedFloat32Array(0.22, 0.37, 0.53, 0.7, 0.86, 1.0)

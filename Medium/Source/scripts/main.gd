@@ -393,7 +393,7 @@ func _process(dt):
  if "shot" in qa and snaps==6:
   await RenderingServer.frame_post_draw
   var target=OS.get_environment("VELA_QA_DIR")
-  if target.is_empty():target="user://" if OS.get_name()=="Linux" else "user://"
+  if target.is_empty():target="user://"
   get_viewport().get_texture().get_image().save_png(target.path_join(("-".join(qa))+".png"))
   stop_audio()
 func msg(s):

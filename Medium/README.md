@@ -1,5 +1,7 @@
 # Medium · Vela Coast
 
+[Исходники / Source](Source/) · [Godot 4.7.2](Source/project.godot) · [Как собрать / How to build](../SOURCES.md)
+
 [**Скачать для Windows x64 · Download for Windows x64**](https://github.com/Cryptopiy/GPT-6.3-ASTRA-Effort-Test/releases/download/v1.0/Medium-VelaCoast-Win64.zip) · 96 MB
 
 ![Vela Coast · Medium](screenshot.jpg)

@@ -3,6 +3,7 @@
 !.gitignore
 !.gitattributes
 !README.md
+!SOURCES.md
 !LICENSE
 !SHA256SUMS.txt
 !NOTICE.md
@@ -13,9 +14,9 @@
 **/Windows/
 
 !*/Source/**
+!*/graphics_upgrade/**
 !*/Blender/**
 !*/Tools/**
-
 **/.godot/
 **/.git/
 **/.cache/
@@ -38,3 +39,13 @@
 *.blend1
 *.bak
 *.tmp
+!Low/Source/profiles/
+!Low/Source/profiles/car*.tres
+*.user
+*.p12
+**/.idea/
+**/Temp/
+**/QA-Output/
+**/.env*
+**/Build/
+**/obj/

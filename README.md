@@ -1,5 +1,7 @@
 # GPT 6.3 Astra · Effort Test
 
+**[Исходники и сборка / Source and build instructions](SOURCES.md)**
+
 **7 гоночных игр для Windows x64** · **7 racing games for Windows x64**
 
 [Русский](#ru) · [English](#en) · [Cryptopiy на YouTube / YouTube channel](https://www.youtube.com/@cryptopiy_)
